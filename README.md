@@ -16,3 +16,6 @@
 
 # 리드온리저장
 https://github.com/svc-develop-team/so-vits-svc
+
+# 링크저장소
+https://chordai.net/
